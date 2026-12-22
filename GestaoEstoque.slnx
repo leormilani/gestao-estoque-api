@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GestaoEstoque.Api/GestaoEstoque.Api.csproj" />
+  <Project Path="GestaoEstoque.Tests/GestaoEstoque.Tests.csproj" />
+</Solution>
